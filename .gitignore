@@ -1,0 +1,26 @@
+# 1. Залежності Composer (їх генерує команда composer install)
+/vendor/
+composer.phar
+
+# 2. Кеш тестів PHPUnit
+.phpunit.result.cache
+.phpunit.cache/
+
+# 3. Артефакти Codeception (скріншоти помилок, HTML-звіти)
+/tests/_output/*
+!/tests/_output/.gitkeep
+
+# 4. Файли середовища (на майбутнє, де лежать паролі від реальної БД)
+.env
+.env.*.local
+
+# 5. Бази даних та логи (якщо ти створював файлову SQLite БД)
+*.sqlite
+*.sqlite3
+*.log
+
+# 6. Налаштування редакторів коду (VS Code, PhpStorm) та ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
